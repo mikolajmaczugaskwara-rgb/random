@@ -1,0 +1,18 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable type="KIND_SpriteKind" id="11[Vcn2UiRl]r)br@BC4">Player</variable><variable type="KIND_SpriteKind" id="K]Y/}=!#PQ2%r/jr4}uY">Projectile</variable><variable type="KIND_SpriteKind" id="tsQY~)0tPhkpC=^CR3RL">Food</variable><variable type="KIND_SpriteKind" id="z|8hem%7-T}q@|rb{GKk">Enemy</variable><variable id="/!CfkG27XzNHR~-/NwSV">mySprite</variable></variables><block type="pxt-on-start" id="!MTHz}$R(2dO7!c;!8}D" x="-205" y="-207"><statement name="HANDLER"><block type="variables_set" id="Kpa^fX~|7592,sJ{P-A5"><field name="VAR" id="/!CfkG27XzNHR~-/NwSV">mySprite</field><value name="VALUE"><shadow type="math_number" id="C!MEprVZUEoXO_6TeJDm"><field name="NUM">0</field></shadow><block type="spritescreate" id="F^t;oy7C|V*TCs[cwQ~h"><value name="img"><shadow type="screen_image_picker" id="aXNvn6%+)FVxJ!+oMgxZ"><field name="img">img`
+. 9 9 9 9 . . . . 9 9 9 9 9 9 9 
+9 9 . . . . . . . . . . . . . 9 
+9 . . . . . . . . . . . . . 9 . 
+9 . . . . . . . . . . . . 9 9 . 
+9 . . . . . . . . . . . 9 9 . . 
+9 . . . . . . . . . . . 9 . . . 
+9 9 9 9 . . . . 9 9 9 9 . . 9 9 
+9 . . 9 9 . . . . . . 9 9 9 9 . 
+9 . . . 9 . . . . . 9 9 . . . . 
+9 . . . . 9 . . . . 9 . . . . . 
+9 . . . . 9 . . . 9 . . . . . . 
+9 . . . . 9 . . . 9 . . . . . . 
+. 9 . . . 9 . . 9 9 . . . . . . 
+. 9 . . 9 9 . . 9 . . . . . . . 
+. 9 9 9 9 . . 9 9 . . . . . . . 
+. . . . . . . 9 . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="73(5/iG~ktNPuj}FHeeC"><field name="MEMBER">Player</field></shadow></value></block></value></block></statement></block><block type="keyonevent" id="[}ftL*qn@*!/rx_2TSiB" x="0" y="0"><field name="button">controller.A</field><field name="event">ControllerButtonEvent.Pressed</field></block></xml>
